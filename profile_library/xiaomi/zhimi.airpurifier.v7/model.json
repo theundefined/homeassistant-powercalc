@@ -42,7 +42,7 @@
     ]
   },
   "measure_description": "Measured manually, one state at a time: off, on with the second motor stopped, Silent, and every Favorite level 0-17 set through the number entity favorite_level. The xiaomi_miio fan entity of this model exposes no percentage, only the presets Auto, Silent and Favorite, so the profile follows the 'Second motor speed' sensor (translation key motor2_speed) in rpm instead. Power was recorded together with that rpm reading; Silent (645 rpm, 4.5 W) matches Favorite level 1 (645 rpm, 4.45 W). Auto mode is not measured separately: it varies the motor speed with air quality and the profile follows the reported rpm. The first motor runs at about 300-330 rpm at all levels except the maximum (498 rpm at Favorite 17); its contribution is folded into the measured points.",
-  "measure_device": "TODO",
+  "measure_device": "Shelly Plus Plug S",
   "measure_method": "manual",
   "mains_voltage": 230,
   "min_version": "v1.25.5",
