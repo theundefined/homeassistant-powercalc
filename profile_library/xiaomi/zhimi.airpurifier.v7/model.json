@@ -1,0 +1,57 @@
+{
+  "calculation_strategy": "composite",
+  "compatible_integrations": [
+    "xiaomi_miio"
+  ],
+  "composite_config": {
+    "mode": "stop_at_first",
+    "strategies": [
+      {
+        "entity_id": "[[entity_by_translation_key:motor2_speed]]",
+        "linear": {
+          "calibrate": [
+            "0 -> 2.0",
+            "645 -> 4.45",
+            "798 -> 5.73",
+            "900 -> 6.85",
+            "945 -> 7.64",
+            "1145 -> 11.45",
+            "1197 -> 12.0",
+            "1296 -> 14.8",
+            "1393 -> 18.36",
+            "1496 -> 22.0",
+            "1644 -> 27.0",
+            "1696 -> 30.6",
+            "1796 -> 33.0",
+            "1843 -> 36.0",
+            "1894 -> 41.0",
+            "1995 -> 46.0",
+            "2094 -> 52.0",
+            "2195 -> 63.0"
+          ]
+        }
+      }
+    ]
+  },
+  "created_at": "2026-12-06T21:17:30Z",
+  "device_type": "air_purifier",
+  "device_specs": {
+    "form_factor": "air_purifier",
+    "connectivity": [
+      "wifi"
+    ]
+  },
+  "measure_description": "Measured manually, one state at a time: off, on with the second motor stopped, Silent, and every Favorite level 0-17 set through the number entity favorite_level. The xiaomi_miio fan entity of this model exposes no percentage, only the presets Auto, Silent and Favorite, so the profile follows the 'Second motor speed' sensor (translation key motor2_speed) in rpm instead. Power was recorded together with that rpm reading; Silent (645 rpm, 4.5 W) matches Favorite level 1 (645 rpm, 4.45 W). Auto mode is not measured separately: it varies the motor speed with air quality and the profile follows the reported rpm. The first motor runs at about 300-330 rpm at all levels except the maximum (498 rpm at Favorite 17); its contribution is folded into the measured points.",
+  "measure_device": "TODO",
+  "measure_method": "manual",
+  "mains_voltage": 230,
+  "min_version": "v1.25.5",
+  "name": "Mi Air Purifier Pro",
+  "standby_power": 1.21,
+  "authors": [
+    {
+      "name": "theundefined",
+      "github": "theundefined"
+    }
+  ]
+}
